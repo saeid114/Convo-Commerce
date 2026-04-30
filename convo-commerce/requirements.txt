@@ -1,0 +1,7 @@
+# No external dependencies required for core functionality.
+# The project uses only Python standard library.
+#
+# Optional dependencies for enhanced features:
+# pyyaml>=6.0         # For YAML template loading
+# flask>=3.0          # For web API deployment
+# pytest>=7.0         # For extended testing
