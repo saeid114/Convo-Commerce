@@ -58,7 +58,7 @@ User Message
 ## Quick Start
 
 ```bash
-git clone https://github.com/yourusername/convo-commerce.git
+git clone https://github.com/saeid114/convo-commerce.git
 cd convo-commerce
 pip install -r requirements.txt
 
